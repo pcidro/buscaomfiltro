@@ -1,0 +1,27 @@
+[
+  {
+    "nome": "Feijão",
+    "preco": 20,
+    "categoria": "Alimento"
+  },
+  {
+    "nome": "Arroz",
+    "preco": 15,
+    "categoria": "Alimento"
+  },
+  {
+    "nome": "Camisa Polo",
+    "preco": 80,
+    "categoria": "Roupas"
+  },
+  {
+    "nome": "Notebook",
+    "preco": 3500,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "nome": "Tênis Esportivo",
+    "preco": 200,
+    "categoria": "Calçados"
+  }
+]
